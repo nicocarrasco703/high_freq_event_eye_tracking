@@ -1,0 +1,80 @@
+user11_params:
+  gamma: 0.38
+  gamma2: 0.5
+  delta: 1
+  update_rate: 20
+
+user12_params:
+  gamma: 0.94
+  gamma2: 0.5
+  delta: 3
+  update_rate: 20
+
+user13_params:
+  bin_threshold: 15
+  delta: 1
+  gamma: 0.15
+  kernel_size: 3
+  update_rate: 50
+  adaptive_thr: False
+
+user14_params:
+  bin_threshold: 20
+  delta: 2
+  gamma: 0.25
+  kernel_size: 3
+  update_rate: 50
+  adaptive_thr: False
+
+user18_params:
+  bin_threshold: 20
+  delta: 2
+  gamma: 0.25
+  kernel_size: 3
+  update_rate: 20
+  adaptive_thr: False
+
+user19_params:
+  bin_threshold: 30
+  delta: 2
+  gamma: 0.5
+  kernel_size: 3
+  update_rate: 20
+  adaptive_thr: False
+
+user20_params:
+  gamma: 0.7509
+  gamma2: 0.5
+  delta: 2
+  update_rate: 20
+
+user21_params:
+  bin_threshold: 15
+  delta: 1
+  gamma: 0.0083
+  gamma_2: 0.5
+  kernel_size: 3
+  update_rate: 20
+
+
+user22_params:
+  bin_threshold: 20
+  delta: 2
+  gamma: 0.25
+  kernel_size: 3
+  update_rate: 40
+  adaptive_thr: False
+
+user23_params:
+  bin_threshold: 15
+  delta: 2
+  gamma: 0.25
+  kernel_size: 3
+  update_rate: 20
+  adaptive_thr: True
+
+user24_params:
+  gamma: 0.53
+  gamma2: 0.5
+  delta: 2
+  update_rate: 20
